@@ -9,4 +9,4 @@ Hieronder plaats ik de 2 links voor deze opdracht.
 [https://styleguide-vervoerregioamsterdam.student.fdnd.nl/input](https://styleguide-vervoerregioamsterdam.student.fdnd.nl/input)
 
 3 is van mijn huidige design (eigen hosting)
-[https://sascha-davidson.github.io/look-and-feel-corporate-identity/](https://sascha-davidson.github.io/look-and-feel-corporate-identity/)
+[https://sascha-davidson.github.io/look-and-feel-corporate-identity/input](https://sascha-davidson.github.io/look-and-feel-corporate-identity/input)
