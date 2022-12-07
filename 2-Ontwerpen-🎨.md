@@ -12,7 +12,7 @@ Dit is hoe ik de gebruik wijze wilde plaatsen, maar input bestaat uit veel versc
 
 ## deel 2
 
-later heb ik mijn ontwerp versimpeld meet meer relevante informatie zoals wat de stijlen zijn die je moet gebruiken. Voor veel input types kan je de zelfde styling gebruiken en niet alle input types worden gebruikt zo ik heb die er uit gelaten. Daarna heb ik er maar twee hoven stijlen. Dit zijn de volgende foto's.
+later heb ik mijn ontwerp versimpeld meet meer relevante informatie zoals wat de stijlen zijn die je moet gebruiken. Voor veel input types kan je de zelfde styling gebruiken en niet alle input types worden gebruikt zo ik heb die er uit gelaten. Daarna heb ik er maar twee hoven stijlen. Dit zijn de volgende foto's. Dit is gekomen doordat de opdracht onduidelijk was in ik niet wist waar ik kon beginnen zo ik heb maar wat gedaan om er achter te kommen wat beter kan. 
 
 ![image](https://user-images.githubusercontent.com/112861160/206202005-e6a799dd-6cf6-40f8-b483-3875c564a079.png)
 
