@@ -1,1 +1,1 @@
-d
+Ik heb zitten ontwerpen en maken te gerlijkentijd. Ik heb bij mijn ontwerpen uitgelegd wat ik gedaan heb.
