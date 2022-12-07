@@ -1,14 +1,8 @@
-<br>
 
-Analyse
+Bij het begin van deze opdracht hebben we in Miro-board en Figma onderdelen van onze website en vervoerregio amsterdams website + de huis style van vervoerregio amsterdam verzameld. Hierdoor hebben we een goed beeld gekregen van wat bij hun huisstyle past en hoe het is gebruikt. Daarna hebben we de onderdelen verdeeld zoals (lay-out,  kleuren, input, navigatie, buttons & enz). Ik heb gekozen om de input type te stijlen. 
 
-Ontwerpen
 
-Bouwen
 
-Testen
 
-Integreren
-<br><br>
 
-![vervoerregio-logo](https://user-images.githubusercontent.com/112861160/199519393-c0f33605-3e44-41a9-b08a-13f89efe2bee.svg)
+
