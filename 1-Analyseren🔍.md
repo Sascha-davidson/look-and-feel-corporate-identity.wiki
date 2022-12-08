@@ -1,3 +1,3 @@
-Tijdens het maken van de website voor Vervoerregio Amsterdam ga ik iedere keer terug naar hun huisstijl voor inspiratie en elementen die bij hun huisstijlen passen. 
+Tijdens het maken van de website voor Vervoerregio Amsterdam ga ik iedere keer terug naar hun huisstijl voor inspiratie en elementen die bij hun huisstijlen passen. Ik heb in deze huisstijl geken [https://github.com/Sascha-davidson/look-and-feel-corporate-identity/blob/main/Vervoerregio%20Handboek_Huisstijl%202021.pdf](https://github.com/Sascha-davidson/look-and-feel-corporate-identity/blob/main/Vervoerregio%20Handboek_Huisstijl%202021.pdf) wat er uit hun huisstijl bestaat. De drie opvallendste onderdelen van hun huisstijl zijn: 1 de curf, 2 de kleuren, 3 de magenta balk. Vervolgens heb ik deze elementen 1 voor 1 toegepast op mijn website.
 
 
