@@ -1,8 +1,6 @@
 <br>
 
-We hebben een living style guid gemaakt voor Vervoerregio Amsterdam. Voor deze opdracht heb ik gebruik gemaakt van hun aangegeven huistyle inplaats van de gemaakte huisstijl door ons vanwege gelimiteerde informatie. Hier kan je de huisstijl zien die ik gebruikt heb 
-[Vervoerregio Handboek_Huisstijl 2021.pdf](https://github.com/Sascha-davidson/look-and-feel-corporate-identity/files/10186019/Vervoerregio.Handboek_Huisstijl.2021.pdf)
-[Vervoerregio Handboek_Huisstijl 2021.pdf](https://github.com/Sascha-davidson/look-and-feel-corporate-identity/files/10186019/Vervoerregio.Handboek_Huisstijl.2021.pdf)
+We hebben een living style guid gemaakt voor Vervoerregio Amsterdam. Voor deze opdracht heb ik gebruik gemaakt van hun aangegeven huistyle inplaats van de gemaakte huisstijl door ons vanwege gelimiteerde informatie. Hier kan je de huisstijl zien die ik gebruikt heb [https://github.com/Sascha-davidson/look-and-feel-corporate-identity/blob/main/Vervoerregio%20Handboek_Huisstijl%202021.pdf](https://github.com/Sascha-davidson/look-and-feel-corporate-identity/blob/main/Vervoerregio%20Handboek_Huisstijl%202021.pdf)
 
 <br><br>
 
