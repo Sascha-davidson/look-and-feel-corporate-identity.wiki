@@ -6,4 +6,4 @@ Mijn html heeft 1 error ontvangen. Deze gaat over de svg die ik inlaad. Deze moe
 ![image](https://user-images.githubusercontent.com/112861160/207019403-a78ffc9f-828a-4037-a557-f5b195c9ee16.png)
 
 IN mijn css staat wel 1 fout. Deze fout is een onderdeel in mijn footer die ik nog wil vervangen voor iets anders. verder staan er geen fouten in.
-![image](https://user-images.githubusercontent.com/112861160/206214304-fa46b6d7-4a01-421f-a4aa-3218c1dadf0c.png)
+![image](https://user-images.githubusercontent.com/112861160/207020043-278f5465-7c92-4de1-a80d-b4b9b40ee4fe.png)
