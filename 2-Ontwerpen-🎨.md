@@ -1,21 +1,5 @@
-## deel 1
-Ik heb zitten ontwerpen en maken te gerlijkentijd zonder goed na te denken wat ik moet maken en hoe ik het zal maken. Hierdoor heb ik veel onderdelen gemaakt die ik uitijndelijk niet heb gebruikt. Dit kan je zien in de afbeelding hier onder. Ik heb geen een van deze elementen behouden.
+Een mooi onderdeel van hun huisstijl die ze hebben is de magenta balk aan de onderkant van de cover op hun huisstijl document. Deze vind ik echt bij hun huisstijl passen zo ik heb ontwerpen gemaakt om te kijken hoe deze er uit zouden zien. Om dit te maken moet ik ook een image als achtergrond hebben. Dit is iets dat ik wilde doen omdat ik eerst gebruik maakten van illustraties maar ik vond het een beetje kinderachtig overkomen zo ik wilde de verandering maken. Het lijk mij ook een goed idee om een foto toe te voegen los van de achtergrond zodat deze makkelijk te vervangen is met de waarde die het nodig heeft. Toen heb ik de schetsen gemaakt en gekeken wat nodig is om de witte tekst goed leesbaar te houden. 
 
-Dit is de intro van wat een input is en waar het voor gebruikt word.
-![image](https://user-images.githubusercontent.com/112861160/206200430-7eae0377-634e-447d-b3a5-09d425dfdf77.png)
+Ik heb ook gekeken waar ik die magenta balk voor kan gebruiken naast design om er ook nog een functie aan te zeten zoals een search bar. Dit is iets dat ik nog wil toevoegen aan mijn website en ik moet nog een styling vinden voor dit. In de afbeelding hieronder is een voorbeeld/denk gedachten
 
-Dit de een iframe met een test websit. Hier kan je de code schrijven om meteen te zien wat het is/word. 
-![image](https://user-images.githubusercontent.com/112861160/206200511-2c38baae-7fc0-44fc-a9a9-2ed25e65ae70.png)
-
-Dit is hoe ik de gebruik wijze wilde plaatsen, maar input bestaat uit veel verschillende types(22 stuks).
-![image](https://user-images.githubusercontent.com/112861160/206200580-cd361e0c-b022-4ed3-9724-e0d70960d5ca.png)
-
-## deel 2
-
-later heb ik mijn ontwerp versimpeld meet meer relevante informatie zoals wat de stijlen zijn die je moet gebruiken. Voor veel input types kan je de zelfde styling gebruiken en niet alle input types worden gebruikt zo ik heb die er uit gelaten. Daarna heb ik er maar twee hoven stijlen. Dit zijn de volgende foto's. Dit is gekomen doordat de opdracht onduidelijk was in ik niet wist waar ik kon beginnen zo ik heb maar wat gedaan om er achter te kommen wat beter kan. 
-
-![image](https://user-images.githubusercontent.com/112861160/206202005-e6a799dd-6cf6-40f8-b483-3875c564a079.png)
-
-![image](https://user-images.githubusercontent.com/112861160/206202065-1890f64b-cf6e-4700-9de1-9b1bac6f335f.png)
-
-![image](https://user-images.githubusercontent.com/112861160/206202123-0bf1de23-89ae-489c-84d7-c3f7a41e6e3b.png)
+![image](https://user-images.githubusercontent.com/112861160/207013571-9fd833a7-e3b6-4def-b49b-f19b9a2a3bf4.png)
